@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" role="img" aria-label="Emblema geométrico dorado">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1d995"/>
+      <stop offset=".52" stop-color="#c49a43"/>
+      <stop offset="1" stop-color="#8b6728"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#gold)" stroke="#8e6b2e" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M150 20 91 122h118Z"/>
+    <path d="m91 130-59 102h118Z"/>
+    <path d="m209 130-59 102h118Z"/>
+  </g>
+  <g fill="none" stroke="#f5e3ae" stroke-width="1.4" opacity=".75">
+    <path d="m150 31-48 83h96Z"/>
+    <path d="m91 141-46 80h92Z"/>
+    <path d="m209 141-46 80h92Z"/>
+  </g>
+</svg>
